@@ -1,0 +1,38 @@
+{
+  "name": "antigravity-zh-auto-guardian",
+  "version": "1.0.0",
+  "description": "Zero-click auto-healing Simplified Chinese localization & cross-version update guardian for Google Antigravity 2.x",
+  "author": "chunlei",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LCL2003222lcl/antigravity-zh-auto-guardian.git"
+  },
+  "main": "auto-guardian.js",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "setup": "node setup.js",
+    "uninstall": "node setup.js --uninstall",
+    "guardian": "node auto-guardian.js --auto-restart",
+    "status": "node auto-guardian.js --status",
+    "self-test": "node auto-guardian.js --self-test",
+    "panel": "node localize.js",
+    "test": "node tests/check-injection-syntax.js"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "chinese",
+    "i18n",
+    "l10n",
+    "localization",
+    "zh-cn",
+    "auto-update",
+    "guardian"
+  ],
+  "dependencies": {
+    "@electron/asar": "3.2.18"
+  }
+}

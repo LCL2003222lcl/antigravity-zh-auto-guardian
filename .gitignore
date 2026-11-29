@@ -1,0 +1,16 @@
+node_modules/
+downloads/
+extracted/
+*.asar
+*.asar.*
+*.stage
+*.tmp
+*.log
+.guardian.lock.json
+.guardian-paused
+.last-checked-asar.json
+.auto-restart-guard.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
